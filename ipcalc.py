@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""ipcalc — IPv4 subnet calculator.
+"""ipcalc, IPv4 subnet calculator.
 
 Usage:
     python ipcalc.py 192.168.1.0/24
